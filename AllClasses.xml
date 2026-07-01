@@ -1,0 +1,7 @@
+<suite name="gitdemo">
+<test name="new test">
+<classes>
+<class name="tests.Demo"/>
+</classes>
+</test>
+</suite>

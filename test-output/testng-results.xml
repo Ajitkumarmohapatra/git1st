@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-01T14:06:40 IST" name="gitdemo" finished-at="2026-07-01T14:06:51 IST" duration-ms="10890">
+    <groups>
+    </groups>
+    <test started-at="2026-07-01T14:06:40 IST" name="new test" finished-at="2026-07-01T14:06:51 IST" duration-ms="10890">
+      <class name="tests.Demo">
+        <test-method signature="run()[pri:0, instance:tests.Demo@6743e411]" started-at="2026-07-01T14:06:40 IST" name="run" finished-at="2026-07-01T14:06:51 IST" duration-ms="10817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- run -->
+      </class> <!-- tests.Demo -->
+    </test> <!-- new test -->
+  </suite> <!-- gitdemo -->
+</testng-results>
